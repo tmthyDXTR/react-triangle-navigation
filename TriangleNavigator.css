@@ -1,0 +1,112 @@
+/* TriangleNavigator.css - Standalone reusable component */
+
+:root {
+  --link-font-size: 16px;
+}
+
+.triangle-navigator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.triangle-navigator .triangle {
+  width: 50vw;
+  height: auto;
+  max-width: 600px;
+  min-width: 300px;
+}
+
+/* Mobile touch optimization */
+@media (max-width: 768px) {
+  .triangle-navigator .triangle {
+    touch-action: pan-x;
+    user-select: none;
+  }
+  
+  .triangle-navigator .mobile-instruction {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #666;
+    font-size: 0.875rem;
+    text-align: center;
+    z-index: 10;
+  }
+}
+
+/* Smooth transition for image changes */
+.triangle-navigator .triangle image {
+  transition: opacity 0.3s ease-in-out;
+}
+
+.triangle-navigator .corner-text {
+  font-size: var(--link-font-size);
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  fill: black;
+  font-family: Arial, sans-serif;
+  user-select: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.triangle-navigator .corner-text:hover {
+  fill: #666;
+}
+
+.triangle-navigator .corner-text.active-inverted {
+  fill: white;
+}
+
+/* Pulse animation for triangle feedback */
+@keyframes pulseExpand {
+  0% {
+    transform: scale(var(--pulse-start-scale, 1));
+    opacity: var(--pulse-start-opacity, 0.3);
+  }
+  100% {
+    transform: scale(var(--pulse-end-scale, 1.8));
+    opacity: 0;
+  }
+}
+
+/* Tablet styles */
+@media (max-width: 1024px) {
+  .triangle-navigator .triangle {
+    width: 60vw;
+  }
+  
+  .triangle-navigator .corner-text {
+    font-size: clamp(0.875rem, 2.8vw, 1.25rem);
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .triangle-navigator .triangle {
+    width: 95vw;
+    max-width: none;
+  }
+  
+  .triangle-navigator .corner-text {
+    font-size: clamp(1rem, 4.5vw, 1.5rem);
+    letter-spacing: 1px;
+  }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+  .triangle-navigator .triangle {
+    width: 98vw;
+  }
+  
+  .triangle-navigator .corner-text {
+    font-size: clamp(1.125rem, 5vw, 1.75rem);
+    letter-spacing: 0.8px;
+  }
+}

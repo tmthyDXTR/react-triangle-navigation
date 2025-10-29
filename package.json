@@ -1,0 +1,49 @@
+{
+  "name": "triangle-navigator",
+  "version": "1.0.0",
+  "description": "A reusable React component for creating interactive triangle-based navigation interfaces",
+  "main": "index.ts",
+  "types": "index.ts",
+  "keywords": [
+    "react",
+    "navigation",
+    "triangle",
+    "geometric",
+    "interactive",
+    "typescript",
+    "mobile-first",
+    "mathematical",
+    "ui-component",
+    "svg",
+    "animation"
+  ],
+  "author": {
+    "name": "supacoda",
+    "url": "https://www.supacoda.de"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/supacoda/triangle-navigator"
+  },
+  "homepage": "https://github.com/supacoda/triangle-navigator#readme",
+  "bugs": {
+    "url": "https://github.com/supacoda/triangle-navigator/issues"
+  },
+  "files": [
+    "TriangleNavigator.tsx",
+    "TriangleNavigator.css",
+    "index.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "example.tsx"
+  ]
+}
